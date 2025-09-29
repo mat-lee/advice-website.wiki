@@ -1,8 +1,8 @@
-# Notes and Todo:
+# Notes and To-do:
 
 ---
 
-## Todo:
+## To-do:
 - Fix Error Messages
 
 ---
